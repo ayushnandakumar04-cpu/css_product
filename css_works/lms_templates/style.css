@@ -187,7 +187,8 @@
         }
 
 .course-btn:hover {
-            background-color: #3829c7;
+            background-color: #6052df;
             color: white;
+            transform: translateY(-3px);
         }
     
