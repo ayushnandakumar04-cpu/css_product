@@ -1,0 +1,65 @@
+body{
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.grid-container{
+    background-color:rgb(225, 216, 216);
+    width: 30%;
+    height: 400px;
+    display: grid;
+    grid-template-rows: repeat(4,1fr);
+    grid-template-columns: repeat(3,1fr);
+    grid-gap:10px;
+    padding:10px;
+    border-radius: 10px;
+}
+.grid-item:nth-child(1){
+    background-color: chartreuse;
+    grid-column: 1/4;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.grid-item:nth-child(2){
+    background-color: chartreuse;
+    grid-row: 2/4;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    width:85px
+}
+
+.grid-item:nth-child(3){
+    background-color: chartreuse;
+    grid-column: 2/4;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    width: 365px;
+}
+.grid-item:nth-child(4){
+    background-color: chartreuse;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.grid-item:nth-child(5){
+    background-color: chartreuse;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.grid-item:nth-child(6){
+    grid-column: 1/4;
+    background-color: chartreuse;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
