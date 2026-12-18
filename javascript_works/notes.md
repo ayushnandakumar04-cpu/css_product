@@ -76,3 +76,24 @@ reverse()
 # hoisting
 
 means only keyword function includes which the function keyword should be on the top while runtime
+
+map()-one obj to other object ex-all batch
+filter()-only condition obj ex-mca batch
+reduce()-for reducing all values into one value
+
+arr.sort((num1,num2)=>num1.num2)
+
+if num1 small to bring infront ascending order
+
+sort((a,b)=>b-a)-descending order placed fast considering bigger
+
+## jsObject
+
+var variable_name={"attribute":"value","attribute":"value"}
+
+to call value:
+variable_name:attribyte/variable_name["attribute"]
+
+to get all keys and values
+
+for (let [u,v] of Object.entrieS(romanobj){consle.log(k,v)})
