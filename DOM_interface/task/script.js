@@ -176,7 +176,7 @@ function Turnorange(){
 
     for(let tag of orange){
         tag.innerHTML=`
-                <img src="./image/mae-mu-U1iYwZ8Dx7k-unsplash.jpg" width="100px">
+                <img src="./image/mae-mu-U1iYwZ8Dx7k-unsplash.jpg" width="60px">
 
                 <audio autoplay> <source src="./audio/ttsmaker-file-2026-12-20-13-38-25.mp3" type="audio/mpeg">
                 </audio>`;
