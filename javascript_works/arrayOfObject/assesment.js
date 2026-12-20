@@ -159,7 +159,7 @@ console.log(Statics);
 var CategorySummary = {};
 
 assessments.forEach(o=>{
-    if(CategorySummary[o.category] === undefined) {
+    if(CategorySummary[o.category] === undefined){
         CategorySummary[o.category] = {
             total_assessments: 0,
             total_attempts: 0
