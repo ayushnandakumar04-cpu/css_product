@@ -1,69 +1,42 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Interactive Learning</title>
+    <title>A-P Interactive Learning</title>
     <link rel="stylesheet" href="sty.css">
 </head>
-
 <body>
     <div class="main-text-container">
         <h1>A-P Interactive Learning</h1>
     </div>
+
     <div class="container">
-        <div class="child" onclick="TurnApple()">
-            <h3 class="apple ">Apple 🍎</h3>
-        </div>
-        <div class="child" onclick="TurnBat()">
-            <h3 class="bat">Bat🦇</h3>
-        </div>
-        <div class="child" onclick="TurnCat()">
-            <h3 class="cat">Cat 🐱</h3>
-        </div>
-        <div class="child" onclick="TurnDog()">
-            <h3 class="dog">Dog 🐶</h3>
-        </div>
-        <div class="child" onclick="TurnElephant()">
-            <h3 class="elephant">Elephant 🐘</h3>
-        </div>
-        <div class="child" onclick="TurnFish()">
-            <h3 class="fish">Fish 🐟</h3>
-        </div>
-        <div class="child" onclick="TurnGrapes()">
-            <h3 class="grapes">Grapes 🍇</h3>
-        </div>
-        <div class="child" onclick="TurnHouse()">
-            <h3 class="house">House 🏠</h3>
-        </div>
-        <div class="child" onclick="TurnIron()">
-            <h3 class="iron">Iron 🧺</h3>
-        </div>
-        <div class="child" onclick="TurnJug()">
-            <h3 class="jug">Jug 🏺</h3>
-        </div>
-        <div class="child" onclick="TurnKite()">
-            <h3 class="kite">Kite 🪁</h3>
-        </div>
-        <div class="child" onclick="Turnlamb()">
-            <h3 class="lamb">Lamb 🐑</h3>
-        </div>
-        <div class="child" onclick="Turnmango()">
-            <h3 class="mango">Mango 🥭</h3>
-        </div>
-        <div class="child" onclick="Turnnest()">
-            <h3 class="nest">Nest🪺</h3>
-        </div>
-        <div class="child" onclick="Turnorange()">
-            <h3 class="orange">Orange 🍊</h3>
-        </div>
-        <div class="child" onclick="Turnpeacock()">
-            <h3 class="peacock">Peacock 🦚</h3>
+        <div class="display"></div>
+
+        <div class="grid">
+            <button onclick="TurnApple()">a</button>
+            <button onclick="TurnBat()">b</button>
+            <button onclick="TurnCat()">c</button>
+            <button onclick="TurnDog()">d</button>
+
+            <button onclick="TurnElephant()">e</button>
+            <button onclick="TurnFish()">f</button>
+            <button onclick="TurnGrapes()">g</button>
+            <button onclick="TurnHouse()">h</button>
+
+            <button onclick="TurnIron()">i</button>
+            <button onclick="TurnJug()">j</button>
+            <button onclick="TurnKite()">k</button>
+            <button onclick="Turnlamb()">l</button>
+
+            <button onclick="Turnmango()">m</button>
+            <button onclick="Turnnest()">n</button>
+            <button onclick="Turnorange()">o</button>
+            <button onclick="Turnpeacock()">p</button>
         </div>
     </div>
 
+    <script src="script.js"></script>
 </body>
-<script src="script.js"></script>
-
 </html>
